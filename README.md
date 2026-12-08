@@ -21,14 +21,6 @@ Aspiring Software / AI Engineer who loves building tools that make everyday life
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📌 Featured projects
-
-| Project | Description |
-|---|---|
-| [project-name](link) | One line on what it does and why you built it |
-| [project-name](link) | One line on what it does and why you built it |
-| [project-name](link) | One line on what it does and why you built it |
-
 ## 🌱 Currently
 
 - Learning: the basics of AI and Machine Learning
@@ -37,6 +29,6 @@ Aspiring Software / AI Engineer who loves building tools that make everyday life
 
 ## 🤝 Let's connect
 
-[LinkedIn](link) · [Email](mailto:you@example.com) · [Portfolio](link)
+[LinkedIn](www.linkedin.com/in/vasilis-politis-a42254320)
 
 *Always happy to learn something new, meet new people, and build things that have a positive impact.*
