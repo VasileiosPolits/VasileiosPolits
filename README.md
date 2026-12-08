@@ -8,7 +8,7 @@ Aspiring Software / AI Engineer who loves building tools that make everyday life
 ## 🔭 What I'm into
 
 - 💻 **Systems programming:** building C/C++ command-line tools and utilities
-- 🔐 **Cybersecurity:** creating educational content that demonstrates well-known vulnerabilities, presented to new members of [INNSEC](https://innsec.uniwa.gr), my department's cybersecurity team
+- 🔐 **Cybersecurity:** creating educational content that demonstrates well-known vulnerabilities, presented to new members of INNSEC, my department's cybersecurity team
 - 🤖 **AI:** exploring how it works and how to build with it
 - 🐧 **Unix & Windows:** comfortable on both, and I enjoy teaching Linux fundamentals to others
 - 🏎️ **Motorsport:** a lifelong fan, and always looking for ways to bring it into projects
