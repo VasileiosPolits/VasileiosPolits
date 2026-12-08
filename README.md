@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Vasilis👋
 
 **MEng student in Informatics & Computer Engineering @ University of West Attica**
 Aspiring Software / AI Engineer who loves building tools that make everyday life easier, and understanding how things work under the hood.
