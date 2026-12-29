@@ -25,7 +25,7 @@ Aspiring Software / AI Engineer who loves building tools that make everyday life
 ## 🌱 Currently
 
 - Learning: the basics of AI and Machine Learning
-- Building: 
+- Building: A remaining useful life prediction model for turbofan engines, built as an end-to-end MLOps project
 - Looking for: opportunities in Software Engineering or AI Engineering
 
 ## 🤝 Let's connect
