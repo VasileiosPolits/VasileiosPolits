@@ -30,6 +30,6 @@ Aspiring Software / AI Engineer who loves building tools that make everyday life
 
 ## 🤝 Let's connect
 
-[LinkedIn](www.linkedin.com/in/vasilis-politis-a42254320)
+[LinkedIn](https://www.linkedin.com/in/vasilis-politis-a42254320)
 
 *Always happy to learn something new, meet new people, and build things that have a positive impact.*
